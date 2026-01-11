@@ -1,0 +1,20 @@
+qp_solver_project/
+├── problems/                    # 存储生成的问题
+│   ├── python/                 # Python格式(.npz)
+│   └── matlab/                 # MATLAB格式(.mat)
+├── results/                    # 求解结果
+│   ├── python_results/         # Python求解结果
+│   ├── matlab_results/         # MATLAB求解结果
+│   └── comparison/             # 比较结果
+├── src/                        # 源代码
+│   ├── qp_generator.py         # QP问题生成器
+│   ├── ipm_solver.py           # 内点法求解器
+│   ├── results_writer.py       # 结果写入器
+│   ├── matlab_script_generator.py  # MATLAB脚本生成
+│   └── comparison_analyzer.py  # 结果比较分析
+├── scripts/                    # 运行脚本
+│   ├── run_python_solver.py    # 主运行脚本
+│   ├── run_matlab_solver.m     # MATLAB求解脚本(自动生成)
+│   └── compare_results.m       # MATLAB比较脚本(自动生成)
+├── requirements.txt            # Python依赖
+└── README.md                   # 说明文档
